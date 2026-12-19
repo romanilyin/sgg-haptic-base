@@ -146,7 +146,9 @@
               "DualSense",
               "Steam",
               "SteamHid",
-              "Switch2Usb"
+              "Switch2Usb",
+              "RumblePad2Usb",
+              "DualShock3Usb"
             ]
           }
         }
