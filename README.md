@@ -8,7 +8,7 @@ A Windows test bench for gamepad input and vibration. You can check buttons, sti
 
 1. Download the Windows x64 ZIP from [Releases](https://github.com/romanilyin/sgg-haptic-base/releases), extract it, and run `Haptic-TestLab.exe`. No installer is needed. Bilingual builds let you switch between English and Russian in the app.
 2. Open **All devices**, pick the controller and note the connection: USB, Bluetooth or wireless receiver. If your controller has an X/D switch, test each mode separately.
-3. In **Input**, move the sticks and triggers and press the buttons. Controls that do not appear are not necessarily broken: the current Windows driver or mode might not expose them.
+3. Open **Testing → Input tests** and choose a check. Use the mouse to operate the app; gamepad buttons and axes are only measured, not used as commands. Controls that do not appear are not necessarily broken: the current connection mode or driver might not expose them.
 4. In the vibration test, start with a short pulse at low intensity. Mark whether you felt it. Only mark cues you actually tried. Press **Esc** to stop output.
 
 Nintendo Switch 2 Pro USB support is experimental. It does not install a driver or imply Bluetooth support.
