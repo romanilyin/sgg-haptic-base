@@ -13,6 +13,8 @@ A Windows test bench for gamepad input and vibration. You can check buttons, sti
 
 **Input overview:** see both sticks, triggers and buttons together. Open a stick test to measure its resting position for two seconds or trace an edge sweep. If the controller is drawn with the wrong button layout, choose Xbox, PlayStation or Nintendo; this changes the display only, not the input mapping.
 
+**DualSense sensors (Windows, USB):** under Input Check, open Gyro and Tilt or Touchpad. Hold the controller still for a gravity-based tilt estimate. Touchpad shows up to two live contacts. Bluetooth and other models are not supported by these checks yet.
+
 Nintendo Switch 2 Pro USB support is experimental. It does not install a driver or imply Bluetooth support.
 
 ## Report a controller
