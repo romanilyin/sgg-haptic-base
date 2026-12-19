@@ -88,6 +88,61 @@
       "mode": null,
       "vibration": "Felt",
       "scope": "Short rear-pair stereo texture. This is separate from the HID cue test."
+    },
+    {
+      "id": "054C:0CE6",
+      "model": "Sony DualSense",
+      "date": "2026-12-19",
+      "platform": "Windows",
+      "transport": "USB",
+      "backend": "Unity Input System",
+      "mode": null,
+      "vibration": "Felt",
+      "scope": "SGG Haptic TestLab 2026-12-19-12: low, high and both body vibration cues felt. No claim for adaptive trigger resistance or wireless modes."
+    },
+    {
+      "id": "054C:0268",
+      "model": "Sony DualShock 3",
+      "date": "2026-12-19",
+      "platform": "Windows",
+      "transport": "USB",
+      "backend": "DualShock3Usb",
+      "mode": "DsHidMini SXS",
+      "vibration": "Felt",
+      "scope": "TestLab 2026-12-19-22: input works; separate low, high, and combined pulses felt. On this unit low-frequency vibration was barely perceptible at 35% and felt at 100%. Stock HID and Bluetooth not covered."
+    },
+    {
+      "id": "046D:C218",
+      "model": "Logitech RumblePad 2",
+      "date": "2026-12-19",
+      "platform": "Windows",
+      "transport": "USB",
+      "backend": "RumblePad2Usb",
+      "mode": null,
+      "vibration": "Felt",
+      "scope": "TestLab 2026-12-19-22: separate low, high, and combined pulses felt. Only the exact named RumblePad 2; excludes the F510 sharing this ID and DirectInput FFB."
+    },
+    {
+      "id": "054C:0CE6",
+      "model": "Sony DualSense",
+      "date": "2026-12-19",
+      "platform": "Windows",
+      "transport": "USB",
+      "backend": "Unity Input System",
+      "mode": null,
+      "vibration": "Felt",
+      "scope": "TestLab 2026-12-19-12: low, high, and combined body-motor cues felt. Adaptive trigger resistance was not verified."
+    },
+    {
+      "id": "045E:0B00",
+      "model": "Microsoft Xbox Elite Series 2",
+      "date": "2026-12-19",
+      "platform": "Windows",
+      "transport": null,
+      "backend": "SDL3 / XInput",
+      "mode": null,
+      "vibration": "Felt",
+      "scope": "TestLab 2026-12-19-19: low, high, and combined body-motor cues felt on the named SDL endpoint. Transport and trigger motors were not tested."
     }
   ]
 }
