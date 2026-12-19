@@ -31,9 +31,9 @@ Nintendo Switch 2 Pro USB support is experimental. It does not install a driver 
 
 [full.json](catalog/full.json) lists all catalogued VID:PID associations, from built-in SGG profiles, the generated SDL-derived index and reviewed additions. IDs can be shared by different devices or modes. A virtual device or a receiver does not identify a physical controller. A match does **not** prove that vibration works.
 
-[Catalog manifest](catalog/manifest.json) · [Catalog schema](schema/catalog-v1.schema.json) · [Manifest schema](schema/manifest-v1.schema.json) · [Third-party notices](catalog/THIRD-PARTY-NOTICES.md)
+[Catalog manifest](catalog/manifest-v2.json) · [Catalog schema](schema/catalog-v1.schema.json) · [Manifest schema](schema/manifest-v2.schema.json) · [Third-party notices](catalog/THIRD-PARTY-NOTICES.md)
 
-TestLab checks for catalog updates on startup and keeps the last valid snapshot for offline use. The manifest and numbered snapshots are the app's update endpoints. To correct or roll back the data, publish a new, higher-numbered snapshot; clients do not downgrade a cached catalog.
+New TestLab builds fetch the stable file full.json via manifest v2. Publish the data and manifest together with a higher version; clients do not downgrade a cached catalog. The older manifest.json and catalog-2.json are kept for already distributed builds. catalog-2.json is a frozen compatibility snapshot, not another catalog.
 
 ## Observed on hardware
 
