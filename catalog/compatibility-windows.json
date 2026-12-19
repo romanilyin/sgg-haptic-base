@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "observations": [
+    {
+      "id": "057E:2069",
+      "model": "Nintendo Switch 2 Pro Controller",
+      "date": "2026-12-19",
+      "platform": "Windows",
+      "transport": null,
+      "backend": null,
+      "mode": null,
+      "vibration": "NotFeltAsReported",
+      "scope": "Reported malfunction in Windows; test route and transport were not recorded. This was before the experimental SDL3 USB route."
+    },
+    {
+      "id": "28DE:1102",
+      "model": "Valve Steam Controller (2015)",
+      "date": "2026-12-18",
+      "platform": "Windows",
+      "transport": "USB",
+      "backend": "SteamHidOutput",
+      "mode": null,
+      "vibration": "Felt",
+      "scope": "Steam closed; result is for direct USB, not Bluetooth or receiver."
+    },
+    {
+      "id": "046D:C218",
+      "model": "Logitech RumblePad 2",
+      "date": "2026-12-18",
+      "platform": "Windows",
+      "transport": "USB",
+      "backend": "Win32 HID output report",
+      "mode": null,
+      "vibration": "Felt",
+      "scope": "Standalone Win32 HID proof; not proof of integration into the shipped TestLab route. ID also occurs on F510 in D mode."
+    },
+    {
+      "id": "045E:028E",
+      "model": "Speedlink XEOX Pro Analog USB SL-6556-BK",
+      "date": "2026-12-18",
+      "platform": "Windows",
+      "transport": "USB",
+      "backend": "XInput",
+      "mode": "X",
+      "vibration": "Felt",
+      "scope": "Physical vibration was weak. Generic XInput ID does not identify this model."
+    },
+    {
+      "id": "0C45:4320",
+      "model": "Speedlink XEOX Pro Analog USB SL-6556-BK",
+      "date": "2026-12-18",
+      "platform": "Windows",
+      "transport": "USB",
+      "backend": "DirectInput capability inventory",
+      "mode": "D",
+      "vibration": "NotTestedNoForceFeedbackExposed",
+      "scope": "With the Windows driver in this test, force feedback was not exposed and no vibration command was sent. Vendor driver untested."
+    },
+    {
+      "id": "045E:0B00",
+      "model": "Microsoft Xbox (exact hardware revision not established)",
+      "date": "2026-12-17",
+      "platform": "Windows",
+      "transport": "Xbox Wireless Adapter for Windows",
+      "backend": "GameInput v3",
+      "mode": null,
+      "vibration": "Felt",
+      "scope": "Exact physical revision not established in this test. Low, high and both trigger channels were observed."
+    },
+    {
+      "id": "054C:0CE6",
+      "model": "Sony DualSense",
+      "date": "2026-12-17",
+      "platform": "Windows",
+      "transport": "USB",
+      "backend": "Haptic native DualSense HID",
+      "mode": null,
+      "vibration": "Felt",
+      "scope": "Separate low, high and both trigger channels were observed."
+    },
+    {
+      "id": "054C:0CE6",
+      "model": "Sony DualSense",
+      "date": "2026-12-17",
+      "platform": "Windows",
+      "transport": "USB",
+      "backend": "WASAPI audio haptics",
+      "mode": null,
+      "vibration": "Felt",
+      "scope": "Short rear-pair stereo texture. This is separate from the HID cue test."
+    }
+  ]
+}

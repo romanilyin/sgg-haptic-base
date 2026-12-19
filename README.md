@@ -14,6 +14,10 @@ Select the device, save its profile or test report, and attach the JSON when ope
 
 ## Catalog
 
-The [manifest](catalog/manifest.json) points to a reviewed list of model names and hardware IDs. An ID can be shared by different devices or modes. A match does not prove that vibration works.
+The [manifest](catalog/manifest.json) points to the full VID:PID catalog used by TestLab: built-in SGG profiles, the generated SDL-derived index, and reviewed additions. See [third-party notices](catalog/THIRD-PARTY-NOTICES.md) for source revisions and licenses.
+
+An ID can be shared by different devices or modes. Virtual devices and receivers are not physical controller identifications. A match does not prove that vibration works.
+
+[Windows compatibility observations](catalog/compatibility-windows.json) are separate, reviewed summaries of actual tests. Each result applies only to its tested mode, transport and backend. They are not raw reports and do not control the app or mark other devices as verified.
 
 [Catalog schema](schema/catalog-v1.schema.json) · [Manifest schema](schema/manifest-v1.schema.json). The manifest carries the schema, version and SHA-256 of the referenced snapshot. Published snapshots are not modified in place; corrections use a new version.
