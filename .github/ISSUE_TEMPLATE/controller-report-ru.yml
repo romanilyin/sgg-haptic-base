@@ -1,0 +1,37 @@
+name: Отчёт о геймпаде
+description: Добавить контроллер, исправить определение модели или сообщить о проблеме с вводом и вибрацией.
+title: "[Геймпад]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Задача и вложения публичные.** Не прикладывайте серийный номер, личные данные или полный лог Windows.
+        Выберите геймпад в TestLab. Сохраните профиль, если тестировали только определение модели, или отчёт, если записали результаты. Для каждого режима и подключения сохраните отдельный JSON.
+  - type: input
+    id: model
+    attributes:
+      label: Модель с корпуса
+    validations:
+      required: true
+  - type: input
+    id: setup
+    attributes:
+      label: Windows, подключение и режим
+      placeholder: "Windows 11; USB, Bluetooth или приёмник; X/D; Steam включён или выключен"
+    validations:
+      required: true
+  - type: upload
+    id: report-json
+    attributes:
+      label: JSON из TestLab
+      description: Приложите файл gamepad-*.json из ControllerReports, не черновик раскладки.
+    validations:
+      required: true
+      accept: ".json"
+  - type: textarea
+    id: observed
+    attributes:
+      label: Что получилось?
+      description: Напишите, что определилось неверно, какой ввод работал и почувствовали ли вы вибрацию.
+    validations:
+      required: true

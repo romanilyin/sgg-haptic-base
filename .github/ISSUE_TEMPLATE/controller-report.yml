@@ -1,38 +1,37 @@
-name: Controller report / Отчёт о геймпаде
+name: Controller report
 description: Add a controller, correct its identification, or report a TestLab input or vibration issue.
 title: "[Controller]: "
 body:
   - type: markdown
     attributes:
       value: |
-        **Задача и вложения публичные.** Не прикладывайте серийный номер, личные данные, полный лог Windows или снимок диспетчера устройств.
-        В TestLab откройте «Все устройства» и выберите геймпад. Если проверили вибрацию, отметьте результат каждого сигнала и нажмите «Сохранить отчёт (JSON)». Если только хотите добавить неизвестную модель, достаточно «Сохранить профиль (JSON)».
-        Attach one exported report for each tested transport or mode. A match does not mean vibration has been verified.
+        **Issues and attachments are public.** Do not attach serial numbers, personal data or full Windows logs.
+        Select your controller in TestLab. Save a profile if you only checked identification, or a report if you recorded results. Save a separate JSON for each tested transport or mode.
   - type: input
     id: model
     attributes:
-      label: Model as printed on the controller / Модель с корпуса
+      label: Model as printed on the controller
     validations:
       required: true
   - type: input
     id: setup
     attributes:
-      label: Windows, connection and mode / Windows, подключение и режим
+      label: Windows, connection and mode
       placeholder: "Windows 11; USB, Bluetooth or receiver; X/D if applicable; Steam on/off"
     validations:
       required: true
   - type: upload
     id: report-json
     attributes:
-      label: TestLab JSON report / JSON из TestLab
-      description: Attach the exported gamepad JSON from ControllerReports, not a mapping draft.
+      label: TestLab JSON report
+      description: Attach the exported gamepad-*.json from ControllerReports, not a mapping draft.
     validations:
       required: true
       accept: ".json"
   - type: textarea
     id: observed
     attributes:
-      label: What happened? / Что получилось?
+      label: What happened?
       description: Tell us what was missing or identified incorrectly, what input worked, and whether you felt vibration.
     validations:
       required: true

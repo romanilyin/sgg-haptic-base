@@ -1,25 +1,34 @@
-# SGG Haptic TestLab distribution
+# SGG Haptic TestLab
 
-Windows preview builds: [Releases](https://github.com/romanilyin/sgg-haptic-base/releases).
+**English** · [Русский](docs/ru/README.md)
 
-## Сообщить о геймпаде / Report a controller
+A Windows test bench for gamepad input and vibration. You can check buttons, sticks, triggers and rumble, then save an observation as JSON.
 
-1. В TestLab откройте «Все устройства» и выберите геймпад. Если модель не распознана, укажите название с корпуса.
-2. Если проверяли вибрацию, отметьте результаты и нажмите «Сохранить отчёт (JSON)». Если нужны только сведения о модели, нажмите «Сохранить профиль (JSON)».
-3. [Создайте отчёт](https://github.com/romanilyin/sgg-haptic-base/issues/new?template=controller-report.yml) и **сразу приложите** файл `gamepad-*.json` из `ControllerReports`. Укажите подключение (USB, Bluetooth или приёмник) и режим X/D, если есть. Для разных режимов сохраните отдельные отчёты.
+## Quick start
 
-Select the device, save its profile or test report, and attach the JSON when opening the issue. [Report JSON Schema v1](schema/controller-report-v1.schema.json). A mapping draft is not a device report.
+1. Download the Windows x64 ZIP from [Releases](https://github.com/romanilyin/sgg-haptic-base/releases), extract it, and run `Haptic-TestLab.exe`. No installer is needed. Bilingual builds let you switch between English and Russian in the app.
+2. Open **All devices**, pick the controller and note the connection: USB, Bluetooth or wireless receiver. If your controller has an X/D switch, test each mode separately.
+3. In **Input**, move the sticks and triggers and press the buttons. Controls that do not appear are not necessarily broken: the current Windows driver or mode might not expose them.
+4. In the vibration test, start with a short pulse at low intensity. Mark whether you felt it. Only mark cues you actually tried. Press **Esc** to stop output.
 
-**Issues and attachments are public.** Check the file before attaching it; do not include personal data or serial numbers. TestLab saves reports only when requested, on your device. Reports are reviewed before adding entries and are not copied as-is into the catalog.
+Nintendo Switch 2 Pro USB support is experimental. It does not install a driver or imply Bluetooth support.
+
+## Report a controller
+
+1. For a new or misidentified model, enter the name printed on the controller. Save the **JSON profile** if you only checked identification; save the **JSON report** if you recorded test results.
+2. [Open a controller report](https://github.com/romanilyin/sgg-haptic-base/issues/new?template=controller-report.yml) and **attach the `gamepad-*.json` from `ControllerReports`**. Include the connection, X/D mode if applicable, and what worked or failed. A mapping draft is not a controller report.
+3. **Issues and attachments are public.** Check the file for personal information before uploading it. TestLab saves reports on your device; it does not upload them. We review observations before adding them to the public catalog.
+
+[Report JSON Schema v1](schema/controller-report-v1.schema.json)
 
 ## Full catalog
 
-[full.json](catalog/full.json) contains all VID:PID entries used by TestLab: built-in SGG profiles, the generated SDL-derived index, and reviewed additions. An ID can be shared by different devices or modes. Virtual devices and receivers do not identify a physical controller. A match does **not** prove that vibration works.
+[full.json](catalog/full.json) lists all catalogued VID:PID associations, from built-in SGG profiles, the generated SDL-derived index and reviewed additions. IDs can be shared by different devices or modes. A virtual device or a receiver does not identify a physical controller. A match does **not** prove that vibration works.
 
 [Catalog manifest](catalog/manifest.json) · [Catalog schema](schema/catalog-v1.schema.json) · [Manifest schema](schema/manifest-v1.schema.json) · [Third-party notices](catalog/THIRD-PARTY-NOTICES.md)
 
-The manifest and numbered snapshots are the TestLab update endpoints; full.json mirrors the current snapshot for direct browsing and download. Published files are never replaced in place. To correct or roll back the data, publish a new, higher-numbered snapshot; clients do not downgrade a cached catalog.
+TestLab checks for catalog updates on startup and keeps the last valid snapshot for offline use. The manifest and numbered snapshots are the app's update endpoints. To correct or roll back the data, publish a new, higher-numbered snapshot; clients do not downgrade a cached catalog.
 
 ## Observed on hardware
 
-[observed-windows.json](catalog/observed-windows.json) are reviewed summaries of real-device checks. Each result applies only to the recorded mode, connection and backend. “Not tested” does not mean “does not work.” The observations do not change app behavior or automatically verify devices.
+[observed-windows.json](catalog/observed-windows.json) contains reviewed summaries of real-device checks. Each result applies only to the recorded mode, connection and backend. “Not tested” does not mean “does not work.” These observations do not change app behavior or automatically verify devices.
