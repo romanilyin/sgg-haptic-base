@@ -11,6 +11,8 @@ A Windows test bench for gamepad input and vibration. You can check buttons, sti
 3. Open **Testing → Input tests** and choose a check. Use the mouse to operate the app; gamepad buttons and axes are only measured, not used as commands. Controls that do not appear are not necessarily broken: the current connection mode or driver might not expose them.
 4. In the vibration test, start with a short pulse at low intensity. Mark whether you felt it. Only mark cues you actually tried. Press **Esc** to stop output.
 
+**Input overview:** see both sticks, triggers and buttons together. Open a stick test to measure its resting position for two seconds or trace an edge sweep. If the controller is drawn with the wrong button layout, choose Xbox, PlayStation or Nintendo; this changes the display only, not the input mapping.
+
 Nintendo Switch 2 Pro USB support is experimental. It does not install a driver or imply Bluetooth support.
 
 ## Report a controller
