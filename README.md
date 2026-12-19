@@ -12,12 +12,14 @@ Select the device, save its profile or test report, and attach the JSON when ope
 
 **Issues and attachments are public.** Check the file before attaching it; do not include personal data or serial numbers. TestLab saves reports only when requested, on your device. Reports are reviewed before adding entries and are not copied as-is into the catalog.
 
-## Catalog
+## Full catalog
 
-The [manifest](catalog/manifest.json) points to the full VID:PID catalog used by TestLab: built-in SGG profiles, the generated SDL-derived index, and reviewed additions. See [third-party notices](catalog/THIRD-PARTY-NOTICES.md) for source revisions and licenses.
+All VID:PID entries used by TestLab: built-in SGG profiles, the generated SDL-derived index, and reviewed additions. An ID can be shared by different devices or modes. Virtual devices and receivers do not identify a physical controller. A match does **not** prove that vibration works.
 
-An ID can be shared by different devices or modes. Virtual devices and receivers are not physical controller identifications. A match does not prove that vibration works.
+[Catalog manifest](catalog/manifest.json) · [Catalog schema](schema/catalog-v1.schema.json) · [Manifest schema](schema/manifest-v1.schema.json) · [Third-party notices](catalog/THIRD-PARTY-NOTICES.md)
 
-[Windows compatibility observations](catalog/compatibility-windows.json) are separate, reviewed summaries of actual tests. Each result applies only to its tested mode, transport and backend. They are not raw reports and do not control the app or mark other devices as verified.
+The manifest identifies the current snapshot and its SHA-256. Published files are never replaced in place. To correct or roll back the data, publish a new, higher-numbered snapshot; clients do not downgrade a cached catalog.
 
-[Catalog schema](schema/catalog-v1.schema.json) · [Manifest schema](schema/manifest-v1.schema.json). The manifest carries the schema, version and SHA-256 of the referenced snapshot. Published snapshots are not modified in place; corrections use a new version.
+## Observed on hardware
+
+[Windows observations](catalog/compatibility-windows.json) are reviewed summaries of real-device checks. Each result applies only to the recorded mode, connection and backend. “Not tested” does not mean “does not work.” The observations do not change app behavior or automatically verify devices.
