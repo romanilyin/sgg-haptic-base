@@ -14,12 +14,12 @@ Select the device, save its profile or test report, and attach the JSON when ope
 
 ## Full catalog
 
-All VID:PID entries used by TestLab: built-in SGG profiles, the generated SDL-derived index, and reviewed additions. An ID can be shared by different devices or modes. Virtual devices and receivers do not identify a physical controller. A match does **not** prove that vibration works.
+[full.json](catalog/full.json) contains all VID:PID entries used by TestLab: built-in SGG profiles, the generated SDL-derived index, and reviewed additions. An ID can be shared by different devices or modes. Virtual devices and receivers do not identify a physical controller. A match does **not** prove that vibration works.
 
 [Catalog manifest](catalog/manifest.json) · [Catalog schema](schema/catalog-v1.schema.json) · [Manifest schema](schema/manifest-v1.schema.json) · [Third-party notices](catalog/THIRD-PARTY-NOTICES.md)
 
-The manifest identifies the current snapshot and its SHA-256. Published files are never replaced in place. To correct or roll back the data, publish a new, higher-numbered snapshot; clients do not downgrade a cached catalog.
+The manifest and numbered snapshots are the TestLab update endpoints; full.json mirrors the current snapshot for direct browsing and download. Published files are never replaced in place. To correct or roll back the data, publish a new, higher-numbered snapshot; clients do not downgrade a cached catalog.
 
 ## Observed on hardware
 
-[Windows observations](catalog/compatibility-windows.json) are reviewed summaries of real-device checks. Each result applies only to the recorded mode, connection and backend. “Not tested” does not mean “does not work.” The observations do not change app behavior or automatically verify devices.
+[observed-windows.json](catalog/observed-windows.json) are reviewed summaries of real-device checks. Each result applies only to the recorded mode, connection and backend. “Not tested” does not mean “does not work.” The observations do not change app behavior or automatically verify devices.
