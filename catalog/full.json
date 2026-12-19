@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": 2,
+  "version": 3,
   "entries": [
     {
       "id": "0010:0082",
@@ -204,6 +204,12 @@
       "id": "045E:02FD",
       "models": [
         "Xbox One Controller"
+      ]
+    },
+    {
+      "id": "045E:02FF",
+      "models": [
+        "Xbox One Controller (SDL3 / XInput)"
       ]
     },
     {

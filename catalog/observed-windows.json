@@ -143,6 +143,17 @@
       "mode": null,
       "vibration": "Felt",
       "scope": "TestLab 2026-12-19-19: low, high, and combined body-motor cues felt on the named SDL endpoint. Transport and trigger motors were not tested."
+    },
+    {
+      "id": "045E:02FF",
+      "model": "Microsoft Xbox One Controller (SDL3 / XInput)",
+      "date": "2026-12-19",
+      "platform": "Windows",
+      "transport": null,
+      "backend": "SDL3 / XInput",
+      "mode": null,
+      "vibration": "Felt",
+      "scope": "TestLab 2026-12-19-19: separate low, high, and combined standard rumble felt. ID is as reported by SDL3 / XInput; the exact hardware revision, transport, input checklist and trigger rumble were not separately verified."
     }
   ]
 }
