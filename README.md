@@ -4,6 +4,12 @@
 
 A Windows test bench for gamepad input and vibration. You can check buttons, sticks, triggers and rumble, then save an observation as JSON.
 
+## License
+
+SunGearGames’ own materials in this repository and the SGG Haptic TestLab builds published here are licensed under the [Stinger Royalty-Free EULA 1.0](https://github.com/romanilyin/stinger-licenses) ([full terms in English](https://github.com/romanilyin/stinger-licenses/blob/main/LICENSES/LicenseRef-Stinger-Royalty-Free-EULA-1.0.md)). You may use them as part of commercial end products, such as games and apps, without royalties. Keep the required notices and attribution. Do not redistribute or sell the licensed materials or their derivatives as standalone products. [Third-party materials](catalog/THIRD-PARTY-NOTICES.md) remain under their own licenses.
+
+Required attribution: **SGG Haptic TestLab © 2026 ROMAN ILYIN.** Canonical repository: [romanilyin/sgg-haptic-base](https://github.com/romanilyin/sgg-haptic-base).
+
 ## Quick start
 
 1. Download the Windows x64 ZIP from [Releases](https://github.com/romanilyin/sgg-haptic-base/releases), extract it, and run `Haptic-TestLab.exe`. No installer is needed. Bilingual builds let you switch between English and Russian in the app.
