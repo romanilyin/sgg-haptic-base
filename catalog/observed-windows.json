@@ -21,7 +21,8 @@
       "backend": "SteamHidOutput",
       "mode": null,
       "vibration": "Felt",
-      "scope": "Steam closed; result is for direct USB, not Bluetooth or receiver."
+      "scope": "Steam closed; result is for direct USB, not Bluetooth or receiver. Operator confirmed basic input, and movement of the desktop pointer was observed with Steam closed. Not an exhaustive button, paddle, touchpad or axis checklist.",
+      "input": "OperatorConfirmedBasic"
     },
     {
       "id": "046D:C218",
@@ -43,7 +44,8 @@
       "backend": "XInput",
       "mode": "X",
       "vibration": "Felt",
-      "scope": "Physical vibration was weak. Generic XInput ID does not identify this model."
+      "scope": "Physical vibration was weak. Generic XInput ID does not identify this model. Operator confirmed basic input on the named XEOX in X mode. This does not certify every axis or extend to a generic device with the same ID.",
+      "input": "OperatorConfirmedBasic"
     },
     {
       "id": "0C45:4320",
@@ -120,7 +122,8 @@
       "backend": "RumblePad2Usb",
       "mode": null,
       "vibration": "Felt",
-      "scope": "TestLab 2026-12-19-22: separate low, high, and combined pulses felt. Only the exact named RumblePad 2; excludes the F510 sharing this ID and DirectInput FFB."
+      "scope": "TestLab 2026-12-19-22: separate low, high, and combined pulses felt. Only the exact named RumblePad 2; excludes the F510 sharing this ID and DirectInput FFB. Operator confirmed basic input on the named Logitech RumblePad 2; not the F510 sharing this ID.",
+      "input": "OperatorConfirmedBasic"
     },
     {
       "id": "054C:0CE6",
@@ -142,7 +145,8 @@
       "backend": "SDL3 / XInput",
       "mode": null,
       "vibration": "Felt",
-      "scope": "TestLab 2026-12-19-19: low, high, and combined body-motor cues felt on the named SDL endpoint. Transport and trigger motors were not tested."
+      "scope": "TestLab 2026-12-19-19: low, high, and combined body-motor cues felt on the named SDL endpoint. Transport and trigger motors were not tested. Operator confirmed basic input on the named SDL3 / XInput endpoint; an exhaustive control checklist is not asserted.",
+      "input": "OperatorConfirmedBasic"
     },
     {
       "id": "045E:02FF",
@@ -153,7 +157,8 @@
       "backend": "SDL3 / XInput",
       "mode": null,
       "vibration": "Felt",
-      "scope": "TestLab 2026-12-19-19: separate low, high, and combined standard rumble felt. ID is as reported by SDL3 / XInput; the exact hardware revision, transport, input checklist and trigger rumble were not separately verified."
+      "scope": "TestLab 2026-12-19-19: separate low, high, and combined standard rumble felt. ID is as reported by SDL3 / XInput; the exact hardware revision, transport, input checklist and trigger rumble were not separately verified. Operator confirmed basic input on the named SDL3 / XInput endpoint; an exhaustive control checklist is not asserted.",
+      "input": "OperatorConfirmedBasic"
     },
     {
       "id": "057E:2006",
@@ -186,7 +191,8 @@
       "backend": "Unity Input System / JoyConPair",
       "mode": "TestLab pair (L + R)",
       "vibration": "Felt",
-      "scope": "TestLab 2026-12-19-29: two physical Joy-Con connected over Bluetooth and manually combined in TestLab. Both single-side cues and the combined cue were felt. Operator saw the right tilt readout; left tilt in paired mode and angle accuracy are unverified. Automatic grouping were not part of this observation."
+      "scope": "TestLab 2026-12-19-29: two physical Joy-Con connected over Bluetooth and manually combined in TestLab. Both single-side cues and the combined cue were felt. Operator saw the right tilt readout; left tilt in paired mode and angle accuracy are unverified. Automatic grouping was not part of this observation. Operator confirmed basic input for this paired configuration. Left-side tilt and angle accuracy remain unverified.",
+      "input": "OperatorConfirmedBasic"
     },
     {
       "id": "057E:2007",
@@ -197,7 +203,8 @@
       "backend": "Unity Input System / JoyConPair",
       "mode": "TestLab pair (L + R)",
       "vibration": "Felt",
-      "scope": "TestLab 2026-12-19-29: two physical Joy-Con connected over Bluetooth and manually combined in TestLab. Both single-side cues and the combined cue were felt. Operator saw the right tilt readout; left tilt in paired mode and angle accuracy are unverified. Automatic grouping were not part of this observation."
+      "scope": "TestLab 2026-12-19-29: two physical Joy-Con connected over Bluetooth and manually combined in TestLab. Both single-side cues and the combined cue were felt. Operator saw the right tilt readout; left tilt in paired mode and angle accuracy are unverified. Automatic grouping was not part of this observation. Operator confirmed basic input for this paired configuration. Left-side tilt and angle accuracy remain unverified.",
+      "input": "OperatorConfirmedBasic"
     }
   ]
 }

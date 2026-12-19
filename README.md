@@ -21,7 +21,7 @@ Nintendo Switch 2 Pro USB support is experimental. It does not install a driver 
 
 ## Report a controller
 
-1. For a new or misidentified model, enter the name printed on the controller. Save the **JSON profile** if you only checked identification; save the **JSON report** if you recorded test results.
+1. In either testing tab, use **Save JSON** to include the input observations and vibration answers so far for the selected controller. Use **Mark input as checked** after you have verified the controls; partial observations can still be saved. If the device is new or misidentified, also enter the model printed on it.
 2. [Open a controller report](https://github.com/romanilyin/sgg-haptic-base/issues/new?template=controller-report.yml) and **attach the `gamepad-*.json` from `ControllerReports`**. Include the connection, X/D mode if applicable, and what worked or failed. A mapping draft is not a controller report.
 3. **Issues and attachments are public.** Check the file for personal information before uploading it. TestLab saves reports on your device; it does not upload them. We review observations before adding them to the public catalog.
 

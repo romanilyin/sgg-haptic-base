@@ -153,7 +153,63 @@
           }
         }
       }
+    },
+    "inputResults": {
+      "description": "Observed input in this session by source. False means not observed in this session, not a hardware failure. operatorConfirmed is a manual acknowledgement of the observed controls, not evidence that every control works.",
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 5,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "source",
+          "leftStick",
+          "rightStick",
+          "leftTrigger",
+          "rightTrigger",
+          "operatorConfirmed",
+          "buttonsSeen",
+          "buttonsAvailable"
+        ],
+        "properties": {
+          "source": {
+            "enum": [
+              "UnityInputSystem",
+              "Sdl3XInput",
+              "Switch2Usb",
+              "DualShock3Usb",
+              "SteamHidRear"
+            ]
+          },
+          "leftStick": {
+            "type": "boolean"
+          },
+          "rightStick": {
+            "type": "boolean"
+          },
+          "leftTrigger": {
+            "type": "boolean"
+          },
+          "rightTrigger": {
+            "type": "boolean"
+          },
+          "operatorConfirmed": {
+            "type": "boolean"
+          },
+          "buttonsSeen": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 1024
+          },
+          "buttonsAvailable": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 1024
+          }
+        }
+      }
     }
   },
-  "description": "A profile or explicit TestLab vibration observations. Missing testResults is not a failure. Reports are moderated before catalog additions."
+  "description": "A controller profile with optional observed live input and explicit rumble results. Missing results are not failures. Reports are reviewed before catalog additions."
 }
