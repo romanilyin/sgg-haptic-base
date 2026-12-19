@@ -176,6 +176,28 @@
       "mode": "Individual",
       "vibration": "Felt",
       "scope": "TestLab 2026-12-19-25: basic controls responded; low, high, and combined cues felt. Motion did not respond in TestLab. Paired mode not tested."
+    },
+    {
+      "id": "057E:2006",
+      "model": "Joy-Con (L)",
+      "date": "2026-12-19",
+      "platform": "Windows",
+      "transport": "Bluetooth",
+      "backend": "Unity Input System / JoyConPair",
+      "mode": "TestLab pair (L + R)",
+      "vibration": "Felt",
+      "scope": "TestLab 2026-12-19-29: two physical Joy-Con connected over Bluetooth and manually combined in TestLab. Both single-side cues and the combined cue were felt. Operator saw the right tilt readout; left tilt in paired mode and angle accuracy are unverified. Automatic grouping were not part of this observation."
+    },
+    {
+      "id": "057E:2007",
+      "model": "Joy-Con (R)",
+      "date": "2026-12-19",
+      "platform": "Windows",
+      "transport": "Bluetooth",
+      "backend": "Unity Input System / JoyConPair",
+      "mode": "TestLab pair (L + R)",
+      "vibration": "Felt",
+      "scope": "TestLab 2026-12-19-29: two physical Joy-Con connected over Bluetooth and manually combined in TestLab. Both single-side cues and the combined cue were felt. Operator saw the right tilt readout; left tilt in paired mode and angle accuracy are unverified. Automatic grouping were not part of this observation."
     }
   ]
 }

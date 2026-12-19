@@ -15,7 +15,7 @@ A Windows test bench for gamepad input and vibration. You can check buttons, sti
 
 **DualSense sensors (Windows, USB):** under Input Check, open Gyro and Tilt or Touchpad. Hold the controller still for a gravity-based tilt estimate. Touchpad shows up to two live contacts. Bluetooth and other models are not supported by these checks yet.
 
-**Unified device tests:** live buttons, sticks, triggers and supported sensors are together. Scroll down to vibration and the separate two-second L2/R2 resistance tests for standard DualSense USB. Original Joy-Con halves show separate pitch and roll estimates only while fresh motion data is being reported.
+**Joy-Con on Windows:** TestLab combines one connected left and one right Joy-Con automatically. With several candidates, choose the halves manually. The split command keeps them separate for the rest of the session. In Input testing, each half has its own pitch and roll. If a dial has no data, move that half’s stick or press a button once, then hold it steady.
 
 Nintendo Switch 2 Pro USB support is experimental. It does not install a driver or imply Bluetooth support.
 
