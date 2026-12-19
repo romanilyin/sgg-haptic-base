@@ -164,7 +164,7 @@
       "backend": "Unity Input System / JoyConHid",
       "mode": "Individual",
       "vibration": "Felt",
-      "scope": "TestLab 2026-12-19-25: basic controls responded; low, high, and combined cues felt. Motion did not respond in TestLab. Paired mode not tested."
+      "scope": "TestLab 2026-12-19-25: basic controls responded; low, high, and combined cues felt. Motion did not respond in build -25; in diagnostic build -26 the operator confirmed tilt displayed after manual activation on this left Joy-Con. Angle accuracy and paired mode not tested."
     },
     {
       "id": "057E:2007",
