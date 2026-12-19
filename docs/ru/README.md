@@ -4,6 +4,12 @@
 
 Стенд для проверки геймпадов на Windows. Можно проверить кнопки, стики, курки и вибрацию, а затем сохранить результат в JSON.
 
+## Лицензия
+
+Собственные материалы SunGearGames в этом репозитории и опубликованные здесь сборки SGG Haptic TestLab распространяются по лицензии [Stinger Royalty-Free EULA 1.0](https://github.com/romanilyin/stinger-licenses) ([полный текст на русском](https://github.com/romanilyin/stinger-licenses/blob/main/LICENSES/LicenseRef-Stinger-Royalty-Free-EULA-1.0.ru.md)). Их можно использовать в составе коммерческих конечных продуктов, например игр и приложений, без выплаты роялти. Сохраняйте обязательные уведомления и указание авторства. Нельзя распространять или продавать лицензируемые материалы и их производные как самостоятельные продукты. Для [сторонних материалов](../../catalog/THIRD-PARTY-NOTICES.md) действуют их собственные лицензии.
+
+Обязательное указание авторства: **SGG Haptic TestLab © 2026 ROMAN ILYIN.** Официальный репозиторий: [romanilyin/sgg-haptic-base](https://github.com/romanilyin/sgg-haptic-base).
+
 ## Быстрый старт
 
 1. Скачайте ZIP для Windows x64 из [Releases](https://github.com/romanilyin/sgg-haptic-base/releases), распакуйте его и запустите `Haptic-TestLab.exe`. Установка не нужна. В двуязычных сборках русский и английский переключаются прямо в приложении.
