@@ -205,6 +205,18 @@
       "vibration": "Felt",
       "scope": "TestLab 2026-12-19-29: two physical Joy-Con connected over Bluetooth and manually combined in TestLab. Both single-side cues and the combined cue were felt. Operator saw the right tilt readout; left tilt in paired mode and angle accuracy are unverified. Automatic grouping was not part of this observation. Operator confirmed basic input for this paired configuration. Left-side tilt and angle accuracy remain unverified.",
       "input": "OperatorConfirmedBasic"
+    },
+    {
+      "id": "057E:2069",
+      "model": "Nintendo Switch 2 Pro Controller",
+      "date": "2026-12-19",
+      "platform": "Windows",
+      "transport": "USB",
+      "backend": "Switch2Usb",
+      "mode": null,
+      "vibration": "Felt",
+      "scope": "TestLab 2026-12-19-31 via Switch2Usb: low, high and combined cues were felt. Both sticks and both triggers responded; 17 of 19 buttons were observed. The operator reported the controls appeared to work; the report did not mark the full input checklist as confirmed. No claim for the other two buttons, motion sensors, or Bluetooth.",
+      "input": "ObservedPartial"
     }
   ]
 }
