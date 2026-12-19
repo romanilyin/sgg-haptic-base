@@ -154,6 +154,28 @@
       "mode": null,
       "vibration": "Felt",
       "scope": "TestLab 2026-12-19-19: separate low, high, and combined standard rumble felt. ID is as reported by SDL3 / XInput; the exact hardware revision, transport, input checklist and trigger rumble were not separately verified."
+    },
+    {
+      "id": "057E:2006",
+      "model": "Joy-Con (L)",
+      "date": "2026-12-19",
+      "platform": "Windows",
+      "transport": "Bluetooth",
+      "backend": "Unity Input System / JoyConHid",
+      "mode": "Individual",
+      "vibration": "Felt",
+      "scope": "TestLab 2026-12-19-25: basic controls responded; low, high, and combined cues felt. Motion did not respond in TestLab. Paired mode not tested."
+    },
+    {
+      "id": "057E:2007",
+      "model": "Joy-Con (R)",
+      "date": "2026-12-19",
+      "platform": "Windows",
+      "transport": "Bluetooth",
+      "backend": "Unity Input System / JoyConHid",
+      "mode": "Individual",
+      "vibration": "Felt",
+      "scope": "TestLab 2026-12-19-25: basic controls responded; low, high, and combined cues felt. Motion did not respond in TestLab. Paired mode not tested."
     }
   ]
 }
