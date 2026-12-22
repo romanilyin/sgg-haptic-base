@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": 3,
+  "version": 4,
   "entries": [
     {
       "id": "0010:0082",
@@ -24,6 +24,12 @@
       "id": "0079:0016",
       "models": [
         "Retro Fighters D6"
+      ]
+    },
+    {
+      "id": "0079:181C",
+      "models": [
+        "Canyon CND-GPW3"
       ]
     },
     {

@@ -217,6 +217,30 @@
       "vibration": "Felt",
       "scope": "TestLab 2026-12-19-31 via Switch2Usb: low, high and combined cues were felt. Both sticks and both triggers responded; 17 of 19 buttons were observed. The operator reported the controls appeared to work; the report did not mark the full input checklist as confirmed. No claim for the other two buttons, motion sensors, or Bluetooth.",
       "input": "ObservedPartial"
+    },
+    {
+      "id": null,
+      "model": "Canyon CND-GPW3",
+      "date": "2026-12-21",
+      "platform": "Windows",
+      "transport": null,
+      "backend": "Unity Input System",
+      "mode": "X",
+      "vibration": "Felt",
+      "scope": "TestLab 2026-12-19-2. The operator felt low, high and combined vibration through Unity Input System in XInput mode. Windows supplied no VID/PID for this input. The model comes from the operator. The mapping draft covers 20 of 24 actions and skips the four D-pad directions.",
+      "input": "ObservedPartial"
+    },
+    {
+      "id": "0079:181C",
+      "model": "Canyon CND-GPW3",
+      "date": "2026-12-21",
+      "platform": "Windows",
+      "transport": null,
+      "backend": "Unity Input System",
+      "mode": "D",
+      "vibration": "NotTested",
+      "scope": "The DirectInput mapping draft supplied 0079:181C and captured 20 of 24 actions. All four D-pad directions were skipped. The operator could not connect vibration in this mode. No motor response was tested. The XInput vibration result applies only to XInput.",
+      "input": "ObservedPartial"
     }
   ]
 }
